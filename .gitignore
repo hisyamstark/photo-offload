@@ -1,0 +1,17 @@
+# Runtime state, manifests, and audit logs (user data - never commit)
+state/
+logs/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.jsonl
+*.log
+
+# Build artifacts and OS clutter
+*.app/
+.build/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+.venv/
